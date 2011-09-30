@@ -1,0 +1,9 @@
+A list of people using Fignition, ordered by their names.
+
+Please add yourself to the list using this format:
+
+<pre><code>* Real name (nickname), Location
+** contacts</code></pre>
+
+* Artem Gnilov (Boo), Ukraine, Kharkiv
+** "GitHub":http://github.com/BooBSD, "Fishl":http://fishl.com/4c555ecd8235b64a5d000001, "Twitter":http://twitter.com/BooBSD
