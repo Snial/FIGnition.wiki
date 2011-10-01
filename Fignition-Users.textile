@@ -5,8 +5,10 @@ Please add yourself to the list using this format:
 <pre><code>* Real name (nickname), Location
 ** contacts</code></pre>
 
-* Steve Parry-Thomas (Steve(spt)), Jupiter Ace Archive, UK
+
 * Artem Gnilov (Boo), Ukraine, Kharkiv
 ** "GitHub":http://github.com/BooBSD, "Fishl":http://fishl.com/4c555ecd8235b64a5d000001, "Twitter":http://twitter.com/BooBSD
+* Steve Parry-Thomas (Steve(spt)), Staffordshire, UK
+** "Jupiter Ace Archive":http://www.jupiter-ace.co.uk
 * Andy Taylor (andytuk), Whittlesey, UK
 ** "www.retrocomputers.eu":http://www.retrocomputers.eu, "Twitter":http://www.twitter.com/andytuk
