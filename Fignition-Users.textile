@@ -5,6 +5,7 @@ Please add yourself to the list using this format:
 <pre><code>* Real name (nickname), Location
 ** contacts</code></pre>
 
+
 * Andy Taylor (andytuk), Whittlesey, UK
 ** "www.retrocomputers.eu":http://www.retrocomputers.eu, "Twitter":http://www.twitter.com/andytuk
 * Artem Gnilov (Boo), Kharkiv, Ukraine
