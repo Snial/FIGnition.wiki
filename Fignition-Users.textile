@@ -10,7 +10,7 @@ Please add yourself to the list using this format:
 ** "www.retrocomputers.eu":http://www.retrocomputers.eu, "Twitter":http://www.twitter.com/andytuk
 * Artem Gnilov (Boo), Kharkiv, Ukraine
 ** "GitHub":http://github.com/BooBSD, "Fishl":http://fishl.com/4c555ecd8235b64a5d000001, "Twitter":http://twitter.com/BooBSD
-* Steve Parry-Thomas (Steve(spt)), Staffordshire, UK
-** "Jupiter Ace Archive":http://www.jupiter-ace.co.uk
 * Simon Greener (Simon), Beverley UK
 ** "Twitter":http://twitter.com/photographbyme
+* Steve Parry-Thomas (Steve(spt)), Staffordshire, UK
+** "Jupiter Ace Archive":http://www.jupiter-ace.co.uk
