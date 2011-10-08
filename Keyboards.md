@@ -2,7 +2,7 @@ This is a short document on how to add an external keyboard (e.g. a PS/2 keyboar
 
 # Hardware
 
-If we term J5-J6 as J5top, J5bottom, J6top, J6bottom then you'll find that J5bottom is connected to PortC.0, J5top can be connected to PortC.1, J6top can be connected to PortC.2 and J6bottom can be connected to PortC.3.
+If we term J5-J6 as J5top, J5bottom, J6top, J6bottom then you'll find that J5bottom is connected to PortC.0, J5top can be connected to PortC.1, J6top can be connected to PortC.2 and J6bottom is connected to PortC.3.
 
 You don't need more than 4 connections to interface to a PS/2 keyboard (apart from power and ground). You'll need to actually solder bridge J5top and J6top. to the adjacent solder pads.
 
