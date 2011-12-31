@@ -8,6 +8,8 @@ Please add yourself to the list using this format:
 
 * Andy Taylor (andytuk), Whittlesey, UK
 ** "www.retrocomputers.eu":http://www.retrocomputers.eu, "Twitter":http://www.twitter.com/andytuk
+* Andrew Ebling, Surrey, UK
+** "www.ibluesky.co.uk":http://www.ibluesky.co.uk, "Twitter":http://twitter.com/andyeb
 * Artem Gnilov (Boo), Kharkiv, Ukraine
 ** "GitHub":http://github.com/BooBSD, "Fishl":http://fishl.com/4c555ecd8235b64a5d000001, "Twitter":http://twitter.com/BooBSD
 * David Bambrough (Dave), Sunderland UK
