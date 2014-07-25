@@ -10,8 +10,8 @@ Please add yourself to the list using this format:
 ** "www.retrocomputers.eu":http://www.retrocomputers.eu, "Twitter":http://www.twitter.com/andytuk
 * Andrew Ebling, Surrey, UK
 ** "www.ibluesky.co.uk":http://www.ibluesky.co.uk, "Twitter":http://twitter.com/andyeb
-* Artem Gnilov (Boo), Kharkiv, Ukraine
-** "GitHub":http://github.com/BooBSD, "Fishl":http://fishl.com/4c555ecd8235b64a5d000001, "Twitter":http://twitter.com/BooBSD
+* Artem Gnilov (Boo), Carpathians, Ukraine
+** "GitHub":http://github.com/BooBSD, "Twitter":http://twitter.com/BooBSD
 * David Bambrough (Dave), Sunderland UK
 * Simon Greener (Simon), Beverley UK
 ** "Twitter":http://twitter.com/photographbyme
