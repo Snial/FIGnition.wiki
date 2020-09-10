@@ -17,3 +17,4 @@ Please add yourself to the list using this format:
 ** "Twitter":http://twitter.com/photographbyme
 * Steve Parry-Thomas (Steve(spt)), Staffordshire, UK
 ** "Jupiter Ace Archive":http://www.jupiter-ace.co.uk
+* David Richards (djrm), Rillington, North Yorkshire
