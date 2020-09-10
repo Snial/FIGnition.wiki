@@ -18,3 +18,4 @@ Please add yourself to the list using this format:
 * Steve Parry-Thomas (Steve(spt)), Staffordshire, UK
 ** "Jupiter Ace Archive":http://www.jupiter-ace.co.uk
 * David Richards (djrm), Rillington, North Yorkshire
+** "GitHub":http://github.com/DavidJRichards/
