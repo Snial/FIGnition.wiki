@@ -12,6 +12,8 @@ Please add yourself to the list using this format:
 ** "www.ibluesky.co.uk":http://www.ibluesky.co.uk, "Twitter":http://twitter.com/andyeb
 * Artem Gnilov (Boo), Carpathians, Ukraine
 ** "GitHub":http://github.com/BooBSD, "Twitter":http://twitter.com/BooBSD
+* Ashley Feniello, Washington, U.S.
+** "GitHub":http://github.com/ashleyf/FIGTurtle
 * David Bambrough (Dave), Sunderland UK
 * Simon Greener (Simon), Beverley UK
 ** "Twitter":http://twitter.com/photographbyme
