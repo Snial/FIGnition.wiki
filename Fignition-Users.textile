@@ -13,7 +13,7 @@ Please add yourself to the list using this format:
 * Artem Gnilov (Boo), Carpathians, Ukraine
 ** "GitHub":http://github.com/BooBSD, "Twitter":http://twitter.com/BooBSD
 * Ashley Feniello, Washington, U.S.
-** "GitHub":http://github.com/ashleyf/FIGTurtle
+** "GitHub":http://github.com/ashleyf/FIGTurtle, "Twitter":http://twitter.com/ashleyfen
 * David Bambrough (Dave), Sunderland UK
 * Simon Greener (Simon), Beverley UK
 ** "Twitter":http://twitter.com/photographbyme
